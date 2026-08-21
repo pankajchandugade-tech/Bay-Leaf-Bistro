@@ -1,0 +1,6 @@
+{
+  "name": "Bay Leaf Bistro",
+  "description": "A luxury, high-end bistro & artisanal café in Baner, Pune offering handcrafted coffee, elevated all-day dining, and memorable hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

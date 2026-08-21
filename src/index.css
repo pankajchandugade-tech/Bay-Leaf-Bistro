@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-forest-950: #0E1A12;
+  --color-forest-900: #132419;
+  --color-forest-800: #1B3022;
+  --color-forest-700: #233E2C;
+  --color-forest-600: #2A3F31;
+  --color-forest-500: #385341;
+  
+  --color-gold-300: #EAD8B1;
+  --color-gold-400: #D6B575;
+  --color-gold-500: #C5A059;
+  --color-gold-600: #A8843D;
+  --color-gold-700: #8A6828;
+
+  --color-ivory-50: #FFFFFF;
+  --color-ivory-100: #FDFCF8;
+  --color-ivory-200: #F6F4EB;
+  --color-ivory-300: #ECE8DA;
+
+  --color-olive-500: #576751;
+  --color-olive-600: #44533F;
+  --color-olive-700: #323F2E;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #1B3022;
+    background-color: #FDFCF8;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Geometric Balance helper classes */
+.gold-accent {
+  color: #C5A059;
+}
+
+.bg-forest {
+  background-color: #1B3022;
+}
+
+.border-gold {
+  border-color: #C5A059;
+}
+
+.hero-overlay {
+  background: linear-gradient(180deg, rgba(27, 48, 34, 0.4) 0%, rgba(19, 36, 25, 0.85) 100%);
+}
+
+.tracking-widest-plus {
+  letter-spacing: 0.3em;
+}
+
+/* Custom smooth scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #132419;
+}
+::-webkit-scrollbar-thumb {
+  background: #C5A059;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #EAD8B1;
+}
+
+/* Glassmorphism & luxury geometric card effects */
+.luxury-glass-dark {
+  background: rgba(19, 36, 25, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(197, 160, 89, 0.22);
+}
+
+.luxury-glass-card {
+  background: rgba(253, 252, 248, 0.96);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(27, 48, 34, 0.12);
+}
+
+.gold-glow {
+  box-shadow: 0 0 35px -10px rgba(197, 160, 89, 0.35);
+}
+
+.subtle-shadow {
+  box-shadow: 0 20px 40px -15px rgba(27, 48, 34, 0.06);
+}
